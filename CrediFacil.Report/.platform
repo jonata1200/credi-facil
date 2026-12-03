@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CrediFácil"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8dd0776b-6439-40e5-843c-5adda0665910"
+  }
+}

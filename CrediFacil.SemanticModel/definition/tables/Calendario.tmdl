@@ -1,0 +1,71 @@
+table Calendario
+	lineageTag: 02253d11-7ab6-4b64-b129-a09bb01974d8
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isHidden
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: 2fd97338-9cb9-45ea-a931-78822306b1df
+		summarizeBy: none
+		sourceColumn: Data
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: c8b93b71-fa29-44fc-8992-292a2e624f67
+		summarizeBy: none
+		sourceColumn: Ano
+
+	column MesNumero
+		dataType: int64
+		isHidden
+		lineageTag: 61e4a263-796d-4f3a-b270-e53fdde710be
+		summarizeBy: none
+		sourceColumn: MesNumero
+
+	column MesAno
+		dataType: string
+		lineageTag: cd16741e-93db-4707-a18c-efc72e260e5e
+		summarizeBy: none
+		sourceColumn: MesAno
+		sortByColumn: AnoMes
+
+	column AnoMes
+		dataType: int64
+		isHidden
+		lineageTag: 1ff7262a-39ad-45c4-ad71-c0b3679b99e3
+		summarizeBy: none
+		sourceColumn: AnoMes
+
+	column Trimestre
+		dataType: string
+		lineageTag: 219a8f5b-3565-4aad-b8ec-9eade4bafd22
+		summarizeBy: none
+		sourceColumn: Trimestre
+
+	column DiaSemana
+		dataType: string
+		lineageTag: bb8d7a90-6673-4125-8a66-c7dcdb7b5118
+		summarizeBy: none
+		sourceColumn: DiaSemana
+
+	column Mes
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: f853121b-367c-4dc4-9479-a80be095a861
+		summarizeBy: none
+		sourceColumn: Mes
+
+	partition Calendario = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "\calendario.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipado = Table.TransformColumnTypes(Cabecalho,{{"Data", type date}, {"Ano", Int64.Type}, {"MesNumero", Int64.Type}, {"MesAno", type text}, {"AnoMes", Int64.Type}, {"Trimestre", type text}, {"DiaSemana", type text}, {"Mes", type date}})
+				in
+				    Tipado
+

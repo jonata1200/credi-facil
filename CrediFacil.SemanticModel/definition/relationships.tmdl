@@ -1,0 +1,12 @@
+relationship 49bd6543-3bbf-469b-8d83-c0f705e8affc
+	fromColumn: Contratos.DataContratacao
+	toColumn: Calendario.Data
+
+relationship f4ec41c9-b084-4cb5-97c1-6e48602f1208
+	fromColumn: Contratos.ClienteID
+	toColumn: Clientes.ClienteID
+
+relationship 1542f810-45bc-40d6-9b6c-b612214b4e51
+	fromColumn: Contratos.Produto
+	toColumn: Produtos.Produto
+

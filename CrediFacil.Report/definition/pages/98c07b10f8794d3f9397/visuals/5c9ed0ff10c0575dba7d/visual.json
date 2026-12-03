@@ -1,0 +1,354 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "5c9ed0ff10c0575dba7d",
+  "position": {
+    "x": 912,
+    "y": 548,
+    "z": 5,
+    "width": 504,
+    "height": 226,
+    "tabOrder": 65
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Leitura do período",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI Semibold', sans-serif",
+                      "fontSize": "10.5pt",
+                      "color": "#0B2545"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI', sans-serif",
+                      "fontSize": "4pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "•  ",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI Semibold', sans-serif",
+                      "fontSize": "8.5pt",
+                      "color": "#C8A64B"
+                    }
+                  },
+                  {
+                    "value": "Carteira de R$ 66,2 mi com 51,8% já liquidada e 15,0% em atraso.",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI', sans-serif",
+                      "fontSize": "8.5pt",
+                      "color": "#334155"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "•  ",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI Semibold', sans-serif",
+                      "fontSize": "8.5pt",
+                      "color": "#C8A64B"
+                    }
+                  },
+                  {
+                    "value": "Empréstimo Pessoal (17,6%) e Consignado (16,7%) lideram a inadimplência.",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI', sans-serif",
+                      "fontSize": "8.5pt",
+                      "color": "#334155"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "•  ",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI Semibold', sans-serif",
+                      "fontSize": "8.5pt",
+                      "color": "#C8A64B"
+                    }
+                  },
+                  {
+                    "value": "PF concentra 60,4% da carteira; o canal Parceiro origina 34,9%.",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI', sans-serif",
+                      "fontSize": "8.5pt",
+                      "color": "#334155"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "•  ",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI Semibold', sans-serif",
+                      "fontSize": "8.5pt",
+                      "color": "#C8A64B"
+                    }
+                  },
+                  {
+                    "value": "App responde por 31,8% da originação e amplia a capilaridade digital.",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI', sans-serif",
+                      "fontSize": "8.5pt",
+                      "color": "#334155"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI', sans-serif",
+                      "fontSize": "4pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Meta de inadimplência 12,0%",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI', sans-serif",
+                      "fontSize": "8pt",
+                      "color": "#64748B"
+                    }
+                  },
+                  {
+                    "value": "     ·     ",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI', sans-serif",
+                      "fontSize": "8pt",
+                      "color": "#C8A64B"
+                    }
+                  },
+                  {
+                    "value": "Gap +3,0 p.p.",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI Semibold', sans-serif",
+                      "fontSize": "8pt",
+                      "color": "#B42318"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Comentário ref. à base completa, sem filtros.",
+                    "textStyle": {
+                      "fontFamily": "'Segoe UI', sans-serif",
+                      "fontSize": "7pt",
+                      "color": "#94A3B8"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E6EBF3'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "14L"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "18L"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "18L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Custom'"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Outer'"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0B2545'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "94L"
+                }
+              }
+            },
+            "shadowBlur": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            },
+            "shadowDistance": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            },
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "90L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

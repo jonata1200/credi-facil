@@ -1,0 +1,108 @@
+table Clientes
+	lineageTag: a06e5a17-c299-484c-9035-7c82bbba4c5b
+
+	measure 'Score Medio' = AVERAGE(Clientes[Score])
+		formatString: 0
+		displayFolder: 2. Risco
+		lineageTag: 1f007ba1-44b3-4559-a6e5-f75430a1bc40
+
+	measure 'Qtd Clientes' = DISTINCTCOUNT(Clientes[ClienteID])
+		formatString: #,##0
+		displayFolder: 3. Base
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2b01
+
+	measure 'Renda Media' = AVERAGE(Clientes[Renda]) / 100
+		formatString: R$ #,##0
+		displayFolder: 3. Base
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2b02
+
+	measure 'Carteira por Cliente' = DIVIDE([Carteira], DISTINCTCOUNT(Contratos[ClienteID]))
+		formatString: R$ #,##0
+		displayFolder: 3. Base
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2b03
+
+	column ClienteID
+		dataType: string
+		isHidden
+		lineageTag: 314f856d-5f3c-416c-b3a0-a10bdebf20d5
+		summarizeBy: none
+		sourceColumn: ClienteID
+
+	column Segmento
+		dataType: string
+		lineageTag: 9e371f6c-d8b8-4c38-96c2-13e0ddeb3837
+		summarizeBy: none
+		sourceColumn: Segmento
+		sortByColumn: SegmentoOrdem
+
+	column UF
+		dataType: string
+		lineageTag: 2a112017-5403-4c43-a8db-96b4cabb515d
+		summarizeBy: none
+		sourceColumn: UF
+
+	column Renda
+		dataType: int64
+		isHidden
+		formatString: R$ #,##0
+		lineageTag: b733cbf3-6053-49a9-aee3-959aba1559c4
+		summarizeBy: none
+		sourceColumn: Renda
+
+	column Score
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f350746-8819-41e3-b8d0-00a617d9a7f1
+		summarizeBy: none
+		sourceColumn: Score
+
+	column SegmentoOrdem
+		dataType: int64
+		isHidden
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2b06
+		summarizeBy: none
+		sourceColumn: SegmentoOrdem
+
+	column 'Faixa Renda'
+		dataType: string
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2b07
+		summarizeBy: none
+		sourceColumn: FaixaRenda
+		sortByColumn: 'Faixa Renda Ordem'
+
+	column 'Faixa Renda Ordem'
+		dataType: int64
+		isHidden
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2b08
+		summarizeBy: none
+		sourceColumn: FaixaRendaOrdem
+
+	column 'Faixa Score'
+		dataType: string
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2b04
+		summarizeBy: none
+		sourceColumn: FaixaScore
+		sortByColumn: 'Faixa Score Ordem'
+
+	column 'Faixa Score Ordem'
+		dataType: int64
+		isHidden
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2b05
+		summarizeBy: none
+		sourceColumn: FaixaScoreOrdem
+
+	partition Clientes = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "\clientes.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipado = Table.TransformColumnTypes(Cabecalho,{{"ClienteID", type text}, {"Segmento", type text}, {"UF", type text}, {"Renda", Int64.Type}, {"Score", Int64.Type}}),
+				    ComFaixa = Table.AddColumn(Tipado, "FaixaScore", each if [Score] >= 800 then "800+" else if [Score] >= 700 then "700-799" else if [Score] >= 600 then "600-699" else if [Score] >= 500 then "500-599" else "Ate 499", type text),
+				    ComOrdem = Table.AddColumn(ComFaixa, "FaixaScoreOrdem", each if [Score] >= 800 then 1 else if [Score] >= 700 then 2 else if [Score] >= 600 then 3 else if [Score] >= 500 then 4 else 5, Int64.Type),
+				    ComSegmento = Table.AddColumn(ComOrdem, "SegmentoOrdem", each if [Segmento] = "PF" then 1 else if [Segmento] = "PME" then 2 else if [Segmento] = "Corporate" then 3 else 9, Int64.Type),
+				    ComRenda = Table.AddColumn(ComSegmento, "FaixaRenda", each if [Renda] >= 2000000 then "Acima de R$ 20 mil" else if [Renda] >= 1500000 then "R$ 15 a 20 mil" else if [Renda] >= 1000000 then "R$ 10 a 15 mil" else if [Renda] >= 500000 then "R$ 5 a 10 mil" else "Ate R$ 5 mil", type text),
+				    ComRendaOrdem = Table.AddColumn(ComRenda, "FaixaRendaOrdem", each if [Renda] >= 2000000 then 1 else if [Renda] >= 1500000 then 2 else if [Renda] >= 1000000 then 3 else if [Renda] >= 500000 then 4 else 5, Int64.Type)
+				in
+				    ComRendaOrdem
+

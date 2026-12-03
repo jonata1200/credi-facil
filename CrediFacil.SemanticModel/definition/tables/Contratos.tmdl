@@ -1,0 +1,159 @@
+table Contratos
+	lineageTag: 0867d177-47a4-4fd8-ad8e-f2adfe8051a0
+
+	measure Carteira = SUM(Contratos[ValorContratado]) / 100
+		formatString: R$ #,##0
+		displayFolder: 1. Carteira
+		lineageTag: 1bf11461-8f9d-4744-b767-a99d7c27b544
+
+	measure 'Valor Pago' = SUM(Contratos[ValorPago]) / 100
+		formatString: R$ #,##0
+		displayFolder: 1. Carteira
+		lineageTag: 20f7928d-bcff-4ff8-8977-55f633255623
+
+	measure 'Ticket Medio' = DIVIDE([Carteira], [Qtd Contratos])
+		formatString: R$ #,##0
+		displayFolder: 1. Carteira
+		lineageTag: 8e7c4ca6-1168-4199-8fd1-16ce81ff3526
+
+	measure 'Qtd Contratos' = COUNTROWS(Contratos)
+		formatString: #,##0
+		displayFolder: 1. Carteira
+		lineageTag: 585666bd-6ae9-49a5-b3c1-7bb1a2c67bb0
+
+	measure 'Inadimplencia %' = DIVIDE(CALCULATE(SUM(Contratos[ValorContratado]), Contratos[Status] = "Inadimplente"), SUM(Contratos[ValorContratado]))
+		formatString: 0.0%
+		displayFolder: 2. Risco
+		lineageTag: a9de7030-ad83-4112-8719-fe1474ec55ef
+
+	measure 'Prazo Medio' = AVERAGE(Contratos[Parcelas])
+		formatString: 0.0
+		displayFolder: 1. Carteira
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a01
+
+	measure 'Carteira Mes Anterior' = CALCULATE([Carteira], DATEADD(Calendario[Data], -1, MONTH))
+		formatString: R$ #,##0
+		displayFolder: 1. Carteira
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a02
+
+	measure 'Var. Carteira MoM %' = DIVIDE([Carteira] - [Carteira Mes Anterior], [Carteira Mes Anterior])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 1. Carteira
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a03
+
+	measure 'Valor em Risco' = CALCULATE([Carteira], Contratos[Status] = "Inadimplente")
+		formatString: R$ #,##0
+		displayFolder: 2. Risco
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a04
+
+	measure 'Contratos Ativos' = CALCULATE(COUNTROWS(Contratos), Contratos[Status] = "Ativo")
+		formatString: #,##0
+		displayFolder: 1. Carteira
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a12
+
+	measure 'Contratos Inadimplentes' = CALCULATE(COUNTROWS(Contratos), Contratos[Status] = "Inadimplente")
+		formatString: #,##0
+		displayFolder: 2. Risco
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a05
+
+	measure 'Taxa de Quitacao %' = DIVIDE(CALCULATE(SUM(Contratos[ValorContratado]), Contratos[Status] = "Quitado"), SUM(Contratos[ValorContratado]))
+		formatString: 0.0%
+		displayFolder: 2. Risco
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a06
+
+	measure 'Meta de Inadimplencia' = 0.12
+		formatString: 0.0%
+		displayFolder: 2. Risco
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a07
+
+	measure 'Gap vs Meta' = [Inadimplencia %] - [Meta de Inadimplencia]
+		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
+		displayFolder: 2. Risco
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a08
+
+	measure '% da Carteira' = DIVIDE([Carteira], CALCULATE([Carteira], ALLSELECTED()))
+		formatString: 0.0%
+		displayFolder: 1. Carteira
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a09
+
+	column ID
+		dataType: string
+		isHidden
+		lineageTag: fa2e95e8-1130-4184-b7c4-23487a4a3034
+		summarizeBy: none
+		sourceColumn: ID
+
+	column DataContratacao
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: da877c85-f752-4ee4-9943-bb997631f043
+		summarizeBy: none
+		sourceColumn: DataContratacao
+
+	column ClienteID
+		dataType: string
+		isHidden
+		lineageTag: dc7505f1-9527-4521-9f64-45bb246f69c2
+		summarizeBy: none
+		sourceColumn: ClienteID
+
+	column Produto
+		dataType: string
+		lineageTag: fe2d47a1-6dad-433a-a988-e973c577874d
+		summarizeBy: none
+		sourceColumn: Produto
+
+	column Canal
+		dataType: string
+		lineageTag: becf318c-f0c8-4d28-81f5-9112bf42145a
+		summarizeBy: none
+		sourceColumn: Canal
+
+	column ValorContratado
+		dataType: int64
+		isHidden
+		formatString: R$ #,##0
+		lineageTag: 86117b54-4270-482f-a1df-1388fc459e17
+		summarizeBy: none
+		sourceColumn: ValorContratado
+
+	column ValorPago
+		dataType: int64
+		isHidden
+		formatString: R$ #,##0
+		lineageTag: c15f0426-12fb-4cf1-885b-56c82adb4838
+		summarizeBy: none
+		sourceColumn: ValorPago
+
+	column Status
+		dataType: string
+		lineageTag: b8872608-69d5-4f11-9c36-c79d97897da1
+		summarizeBy: none
+		sourceColumn: Status
+		sortByColumn: StatusOrdem
+
+	column Parcelas
+		dataType: int64
+		formatString: 0
+		lineageTag: a37d1c32-7c26-417d-b4ed-fc5f60180dde
+		summarizeBy: none
+		sourceColumn: Parcelas
+
+	column StatusOrdem
+		dataType: int64
+		isHidden
+		lineageTag: 6a3c2b7e-6cf1-4f5a-9a63-6f5d8c1e2a10
+		summarizeBy: none
+		sourceColumn: StatusOrdem
+
+	partition Contratos = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "\contratos.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipado = Table.TransformColumnTypes(Cabecalho,{{"ID", type text}, {"DataContratacao", type date}, {"ClienteID", type text}, {"Produto", type text}, {"Canal", type text}, {"ValorContratado", Int64.Type}, {"ValorPago", Int64.Type}, {"Status", type text}, {"Parcelas", Int64.Type}}),
+				    ComOrdem = Table.AddColumn(Tipado, "StatusOrdem", each if [Status] = "Ativo" then 1 else if [Status] = "Quitado" then 2 else if [Status] = "Inadimplente" then 3 else 9, Int64.Type)
+				in
+				    ComOrdem
+
