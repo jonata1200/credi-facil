@@ -23,7 +23,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI Semibold', sans-serif",
                       "fontSize": "10.5pt",
-                      "color": "#0B2545"
+                      "color": "#08203F"
                     }
                   }
                 ],
@@ -49,7 +49,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI Semibold', sans-serif",
                       "fontSize": "8.5pt",
-                      "color": "#C8A64B"
+                      "color": "#F5B400"
                     }
                   },
                   {
@@ -57,7 +57,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI', sans-serif",
                       "fontSize": "8.5pt",
-                      "color": "#334155"
+                      "color": "#3B4A5F"
                     }
                   }
                 ],
@@ -70,7 +70,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI Semibold', sans-serif",
                       "fontSize": "8.5pt",
-                      "color": "#C8A64B"
+                      "color": "#F5B400"
                     }
                   },
                   {
@@ -78,7 +78,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI', sans-serif",
                       "fontSize": "8.5pt",
-                      "color": "#334155"
+                      "color": "#3B4A5F"
                     }
                   }
                 ],
@@ -91,7 +91,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI Semibold', sans-serif",
                       "fontSize": "8.5pt",
-                      "color": "#C8A64B"
+                      "color": "#F5B400"
                     }
                   },
                   {
@@ -99,7 +99,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI', sans-serif",
                       "fontSize": "8.5pt",
-                      "color": "#334155"
+                      "color": "#3B4A5F"
                     }
                   }
                 ],
@@ -112,7 +112,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI Semibold', sans-serif",
                       "fontSize": "8.5pt",
-                      "color": "#C8A64B"
+                      "color": "#F5B400"
                     }
                   },
                   {
@@ -120,7 +120,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI', sans-serif",
                       "fontSize": "8.5pt",
-                      "color": "#334155"
+                      "color": "#3B4A5F"
                     }
                   }
                 ],
@@ -146,7 +146,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI', sans-serif",
                       "fontSize": "8pt",
-                      "color": "#64748B"
+                      "color": "#5A6B82"
                     }
                   },
                   {
@@ -154,7 +154,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI', sans-serif",
                       "fontSize": "8pt",
-                      "color": "#C8A64B"
+                      "color": "#F5B400"
                     }
                   },
                   {
@@ -162,7 +162,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI Semibold', sans-serif",
                       "fontSize": "8pt",
-                      "color": "#B42318"
+                      "color": "#D92D20"
                     }
                   }
                 ],
@@ -175,7 +175,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI', sans-serif",
                       "fontSize": "7pt",
-                      "color": "#94A3B8"
+                      "color": "#8A99AD"
                     }
                   }
                 ],
@@ -233,7 +233,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E6EBF3'"
+                      "Value": "'#DDE7F5'"
                     }
                   }
                 }
@@ -312,7 +312,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0B2545'"
+                      "Value": "'#08203F'"
                     }
                   }
                 }

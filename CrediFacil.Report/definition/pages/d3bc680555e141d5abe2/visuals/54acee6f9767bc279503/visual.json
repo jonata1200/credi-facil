@@ -23,7 +23,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI Semibold', sans-serif",
                       "fontSize": "8pt",
-                      "color": "#E2E8F0"
+                      "color": "#E4ECF7"
                     }
                   }
                 ],
@@ -36,7 +36,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI', sans-serif",
                       "fontSize": "7.5pt",
-                      "color": "#A7B9D1"
+                      "color": "#B9CBE3"
                     }
                   }
                 ],
@@ -94,7 +94,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E6EBF3'"
+                      "Value": "'#DDE7F5'"
                     }
                   }
                 }

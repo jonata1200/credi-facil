@@ -52,6 +52,11 @@
       "type": "RegisteredResources",
       "items": [
         {
+          "name": "credifacil-logo-dark.svg",
+          "path": "credifacil-logo-dark.svg",
+          "type": "Image"
+        },
+        {
           "name": "CrediCorporativo.json",
           "path": "CrediCorporativo.json",
           "type": "CustomTheme"

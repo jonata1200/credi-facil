@@ -1,5 +1,7 @@
 # CrediFácil — Painel de Crédito (Power BI)
 
+![Logo CrediFácil](brand/credifacil-logo-light.png)
+
 Dashboard executivo de carteira de crédito, construído em Power BI com modelagem estrela, medidas DAX, tema corporativo e navegação em quatro visões. Os dados são **sintéticos**, gerados para demonstração de portfólio.
 
 ## Como abrir
@@ -32,9 +34,10 @@ Dashboard executivo de carteira de crédito, construído em Power BI com modelag
 
 ## Design
 
-- Paleta corporativa: azul-marinho `#0B2545`, dourado `#C8A64B` e cinzas de apoio.
-- Cabeçalho fixo com marca, contexto da base e identificação da diretoria.
-- Cartões de KPI com valores completos, barras e colunas com rótulos, matriz com cabeçalho navy e tabela com linhas alternadas.
+- Marca: logo CrediFácil (monograma C com check) em `brand/`, aplicado no cabeçalho de todas as páginas.
+- Paleta corporativa: azul profundo `#08203F`, azul royal `#1D4ED8`, amarelo `#F5B400` e cinzas de apoio.
+- Cabeçalho fixo com logo, contexto da base e identificação da diretoria.
+- Cartões de KPI com valores completos; barras e colunas em azul royal; risco em vermelho; totais destacados em amarelo claro.
 - Tema registrado em `StaticResources/RegisteredResources/CrediCorporativo.json`.
 - Layout em grade de 12 colunas, margens de 24 px e rodapé com paginação.
 
@@ -46,6 +49,7 @@ Dashboard executivo de carteira de crédito, construído em Power BI com modelag
   CrediFacil.SemanticModel/   modelo TMDL (tabelas, medidas, relacionamentos)
   CrediFacil.Report/          relatório PBIR (páginas, visuais, tema)
   Data/                       CSVs sintéticos
+  brand/                      identidade visual (logo SVG/PNG e paleta)
   README.md
 ```
 
