@@ -5,8 +5,8 @@
     "x": 71,
     "y": 0,
     "z": 2,
-    "width": 1,
     "height": 810,
+    "width": 1,
     "tabOrder": 0
   },
   "visual": {
@@ -183,7 +183,6 @@
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": false
+    }
   }
 }

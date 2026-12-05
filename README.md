@@ -57,17 +57,27 @@ O painel funciona como a camada de leitura executiva da carteira, com navegaçã
 
 ### Visão Executiva
 
-![Visão Executiva](docs/preview.png)
+![Visão Executiva](docs/01-visao-executiva.png)
 
 *4 KPIs, evolução da carteira, composição por status, inadimplência por segmento, carteira por canal e leitura do período.*
 
-### As outras visões
+### Carteira & Performance
 
-| Página | O que entrega |
-|---|---|
-| **Carteira & Performance** | Evolução mensal de carteira e valor pago, mix por canal e produto, matriz produto × status e filtros de ano, segmento e canal. |
-| **Risco & Inadimplência** | Inadimplência por produto, UF e faixa de score; exposição em atraso e desempenho por produto. |
-| **Base de Clientes** | Perfil da base, renda e score; distribuição por UF, segmento, faixa de renda e faixa de score. |
+![Carteira & Performance](docs/02-carteira-performance.png)
+
+*Carteira e valor pago por mês, mix por canal e produto, matriz produto × status e filtros de ano, segmento e canal.*
+
+### Risco & Inadimplência
+
+![Risco & Inadimplência](docs/03-risco-inadimplencia.png)
+
+*Inadimplência por produto, UF e faixa de score; valor em risco, contratos inadimplentes e desempenho por produto.*
+
+### Base de Clientes
+
+![Base de Clientes](docs/04-base-clientes.png)
+
+*Perfil da base, renda e score; distribuição por UF, segmento, faixa de renda e faixa de score, com carteira por cliente.*
 
 ---
 
@@ -220,7 +230,7 @@ credi-facil/
 ├── CrediFacil.Report/          relatório PBIR (4 páginas, tema onyx, rail)
 ├── Data/                       CSVs sintéticos
 ├── brand/                      logo, banner, ícones e fundo
-├── docs/                       prévia do painel
+├── docs/                       prints das quatro páginas
 ├── AGENTS.md                   regras de trabalho
 └── README.md
 ```
@@ -249,7 +259,7 @@ credi-facil/
 - [AGENTS.md](AGENTS.md) — regras de trabalho e padrão do projeto.
 - `CrediFacil.SemanticModel/definition` — tabelas, relacionamentos, medidas e parâmetro de dados.
 - `CrediFacil.Report/definition` — páginas, visuais e tema do relatório.
-- `docs/preview.png` — prévia da Visão Executiva.
+- `docs/` — prints das quatro páginas do painel.
 
 Validação do relatório:
 

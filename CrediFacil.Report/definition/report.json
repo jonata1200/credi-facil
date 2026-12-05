@@ -52,6 +52,11 @@
       "type": "RegisteredResources",
       "items": [
         {
+          "name": "CrediCorporativo.json",
+          "path": "CrediCorporativo.json",
+          "type": "CustomTheme"
+        },
+        {
           "name": "credifacil-logo-onyx.svg",
           "path": "credifacil-logo-onyx.svg",
           "type": "Image"
@@ -67,13 +72,8 @@
           "type": "Image"
         },
         {
-          "name": "icon-nav-home.svg",
-          "path": "icon-nav-home.svg",
-          "type": "Image"
-        },
-        {
-          "name": "icon-nav-home-active.svg",
-          "path": "icon-nav-home-active.svg",
+          "name": "icon-nav-chart-active.svg",
+          "path": "icon-nav-chart-active.svg",
           "type": "Image"
         },
         {
@@ -82,13 +82,13 @@
           "type": "Image"
         },
         {
-          "name": "icon-nav-chart-active.svg",
-          "path": "icon-nav-chart-active.svg",
+          "name": "icon-nav-home-active.svg",
+          "path": "icon-nav-home-active.svg",
           "type": "Image"
         },
         {
-          "name": "icon-nav-shield.svg",
-          "path": "icon-nav-shield.svg",
+          "name": "icon-nav-home.svg",
+          "path": "icon-nav-home.svg",
           "type": "Image"
         },
         {
@@ -97,13 +97,8 @@
           "type": "Image"
         },
         {
-          "name": "icon-nav-users.svg",
-          "path": "icon-nav-users.svg",
-          "type": "Image"
-        },
-        {
-          "name": "icon-nav-users-active.svg",
-          "path": "icon-nav-users-active.svg",
+          "name": "icon-nav-shield.svg",
+          "path": "icon-nav-shield.svg",
           "type": "Image"
         },
         {
@@ -112,9 +107,14 @@
           "type": "Image"
         },
         {
-          "name": "CrediCorporativo.json",
-          "path": "CrediCorporativo.json",
-          "type": "CustomTheme"
+          "name": "icon-nav-users-active.svg",
+          "path": "icon-nav-users-active.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-users.svg",
+          "path": "icon-nav-users.svg",
+          "type": "Image"
         }
       ]
     }
