@@ -90,6 +90,8 @@ table Contratos
 		summarizeBy: none
 		sourceColumn: DataContratacao
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column ClienteID
 		dataType: string
 		isHidden

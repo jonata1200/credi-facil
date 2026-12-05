@@ -11,6 +11,8 @@ table Calendario
 		summarizeBy: none
 		sourceColumn: Data
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column Ano
 		dataType: int64
 		formatString: 0
@@ -58,6 +60,8 @@ table Calendario
 		lineageTag: f853121b-367c-4dc4-9479-a80be095a861
 		summarizeBy: none
 		sourceColumn: Mes
+
+		annotation UnderlyingDateTimeDataType = Date
 
 	partition Calendario = m
 		mode: import

@@ -4,11 +4,13 @@
 
 Dashboard executivo de carteira de crédito, construído em Power BI com modelagem estrela, medidas DAX, tema corporativo e navegação em quatro visões. Os dados são **sintéticos**, gerados para demonstração de portfólio.
 
+![Prévia do painel](docs/preview.png)
+
 ## Como abrir
 
 1. Abra `CrediFacil.pbip` no Power BI Desktop.
 2. Na primeira abertura, clique em **Atualizar** para carregar os CSVs.
-3. Se os dados não carregarem, ajuste o parâmetro `PastaDados` para a pasta `Data` do projeto.
+3. Se os dados não carregarem, ajuste o parâmetro `PastaDados` para a pasta `Data` do projeto. O repositório usa o caminho genérico `C:\Caminho\Para\CrediFacil\Data`.
 4. Feche os painéis laterais de Filtros e Visualizações para ver o painel em tela cheia (1512 × 810, com rail de navegação de 72 px).
 
 ## Páginas
@@ -51,6 +53,7 @@ Dashboard executivo de carteira de crédito, construído em Power BI com modelag
   CrediFacil.Report/          relatório PBIR (páginas, visuais, tema)
   Data/                       CSVs sintéticos
   brand/                      identidade visual (logo, ícones, fundo e paleta)
+  docs/                       prévia do painel
   README.md
 ```
 
