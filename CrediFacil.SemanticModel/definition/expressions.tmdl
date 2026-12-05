@@ -1,4 +1,4 @@
-expression PastaDados = "C:\Caminho\Para\CrediFacil\Data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression PastaDados = "C:\Users\Jonata\Documents\GitHub\credi-facil\Data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: 3fbeb481-d5b6-4a53-98e8-9e059f4a36a1
 
 	annotation PBI_ResultType = Text
