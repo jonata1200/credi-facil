@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80">
-  <g transform="translate(0,8)">
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="#F5B400"/>
-  <path d="M 37.1 17.9 A 15 15 0 1 0 37.1 46.1" fill="none" stroke="#08203F" stroke-width="7.0" stroke-linecap="round"/>
-  <path d="M 40.0 32.0 L 45.0 36.5 L 51.0 27.0" fill="none" stroke="#08203F" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <text x="82" y="43" font-family="Segoe UI Semibold, Segoe UI, sans-serif" font-size="30" font-weight="600" fill="#FFFFFF" letter-spacing="-0.5">credifácil</text>
-  <text x="83" y="62" font-family="Segoe UI Semibold, Segoe UI, sans-serif" font-size="8.5" font-weight="600" fill="#F5B400" letter-spacing="2.9">INTELIGÊNCIA DE CRÉDITO</text>
-</svg>

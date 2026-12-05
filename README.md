@@ -1,6 +1,6 @@
 # CrediFácil — Painel de Crédito (Power BI)
 
-![Logo CrediFácil](brand/credifacil-logo-light.png)
+![Logo CrediFácil](brand/credifacil-banner-onyx.png)
 
 Dashboard executivo de carteira de crédito, construído em Power BI com modelagem estrela, medidas DAX, tema corporativo e navegação em quatro visões. Os dados são **sintéticos**, gerados para demonstração de portfólio.
 
@@ -9,16 +9,16 @@ Dashboard executivo de carteira de crédito, construído em Power BI com modelag
 1. Abra `CrediFacil.pbip` no Power BI Desktop.
 2. Na primeira abertura, clique em **Atualizar** para carregar os CSVs.
 3. Se os dados não carregarem, ajuste o parâmetro `PastaDados` para a pasta `Data` do projeto.
-4. Feche os painéis laterais de Filtros e Visualizações para ver o painel em tela cheia (1440 × 810).
+4. Feche os painéis laterais de Filtros e Visualizações para ver o painel em tela cheia (1512 × 810, com rail de navegação de 72 px).
 
 ## Páginas
 
 | Página | Conteúdo |
 |---|---|
 | Visão Executiva | KPIs de carteira, inadimplência e ticket; evolução mensal; composição por status; inadimplência por segmento; leitura do período |
-| Carteira & Performance | Originação mensal, mix por canal e produto, matriz produto × status; filtros de ano, segmento e canal |
+| Carteira & Performance | Evolução mensal de carteira e valor pago, mix por canal e produto, matriz produto × status; filtros de ano, segmento e canal |
 | Risco & Inadimplência | Inadimplência por produto, UF e faixa de score; exposição em atraso; desempenho por produto |
-| Base de Clientes | Perfil da base, renda e score; distribuição por UF, segmento e faixa de score; dispersão renda × score |
+| Base de Clientes | Perfil da base, renda e score; distribuição por UF, segmento, faixa de renda e faixa de score |
 
 ## Modelo
 
@@ -34,12 +34,13 @@ Dashboard executivo de carteira de crédito, construído em Power BI com modelag
 
 ## Design
 
-- Marca: logo CrediFácil (monograma C com check) em `brand/`, aplicado no cabeçalho de todas as páginas.
-- Paleta corporativa: azul profundo `#08203F`, azul royal `#1D4ED8`, amarelo `#F5B400` e cinzas de apoio.
-- Cabeçalho fixo com logo, contexto da base e identificação da diretoria.
-- Cartões de KPI com valores completos; barras e colunas em azul royal; risco em vermelho; totais destacados em amarelo claro.
+- Marca: logo onyx CrediFácil (monograma C com check) em `brand/`, aplicado no cabeçalho da rail de todas as páginas.
+- Paleta: fundo onyx `#121417`, superfícies `#1B1E23`, dourado `#C9A86A`, dourado claro `#E8C98A` e texto creme `#F2EEE6`.
+- Rail de navegação de 72 px com ícones (visão, carteira, risco e clientes), disco dourado no item ativo e marca no topo.
+- Cabeçalho fixo com logo, contexto da base e identificação da diretoria; cartões arredondados com bordas quentes.
+- Barras e linhas em dourado; risco em vermelho; totais destacados em dourado sobre fundo escuro.
 - Tema registrado em `StaticResources/RegisteredResources/CrediCorporativo.json`.
-- Layout em grade de 12 colunas, margens de 24 px e rodapé com paginação.
+- Layout em grade de 12 colunas, margens de 24 px, rail de 72 px e rodapé com paginação.
 
 ## Estrutura do projeto
 
@@ -49,7 +50,7 @@ Dashboard executivo de carteira de crédito, construído em Power BI com modelag
   CrediFacil.SemanticModel/   modelo TMDL (tabelas, medidas, relacionamentos)
   CrediFacil.Report/          relatório PBIR (páginas, visuais, tema)
   Data/                       CSVs sintéticos
-  brand/                      identidade visual (logo SVG/PNG e paleta)
+  brand/                      identidade visual (logo, ícones, fundo e paleta)
   README.md
 ```
 
@@ -57,4 +58,4 @@ Dashboard executivo de carteira de crédito, construído em Power BI com modelag
 
 Apresente como **projeto de portfólio**, não como trabalho realizado em empresa:
 
-> "Dashboard de crédito em Power BI com dados sintéticos: modelagem estrela, DAX para carteira e inadimplência, tema corporativo e quatro visões analíticas (executiva, performance, risco e clientes)."
+> "Dashboard de crédito em Power BI com dados sintéticos: modelagem estrela, DAX para carteira e inadimplência, tema onyx + dourado, navegação lateral e quatro visões analíticas (executiva, performance, risco e clientes)."

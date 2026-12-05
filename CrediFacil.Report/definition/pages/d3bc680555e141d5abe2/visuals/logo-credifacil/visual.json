@@ -2,9 +2,9 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "logo-credifacil",
   "position": {
-    "x": 24,
+    "x": 96,
     "y": 5,
-    "z": 42,
+    "z": 52,
     "width": 300,
     "height": 75,
     "tabOrder": 102
@@ -20,7 +20,7 @@
                 "ResourcePackageItem": {
                   "PackageName": "RegisteredResources",
                   "PackageType": 1,
-                  "ItemName": "credifacil-logo-dark.svg"
+                  "ItemName": "credifacil-logo-onyx.svg"
                 }
               }
             }

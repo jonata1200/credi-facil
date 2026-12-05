@@ -2,9 +2,9 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "1e215ddd0ded4582b098",
   "position": {
-    "x": 24,
+    "x": 96,
     "y": 296,
-    "z": 4,
+    "z": 14,
     "height": 236,
     "width": 688,
     "tabOrder": 4
@@ -105,7 +105,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#3B4A5F'"
+                      "Value": "'#C9C2B5'"
                     }
                   }
                 }
@@ -170,7 +170,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#3B4A5F'"
+                      "Value": "'#C9C2B5'"
                     }
                   }
                 }
@@ -208,7 +208,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#D92D20'"
+                      "Value": "'#E5484D'"
                     }
                   }
                 }
@@ -241,7 +241,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0B1F3A'"
+                      "Value": "'#F2EEE6'"
                     }
                   }
                 }
@@ -286,7 +286,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#1B1E23'"
                     }
                   }
                 }
@@ -317,7 +317,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#DDE7F5'"
+                      "Value": "'#2B3037'"
                     }
                   }
                 }
@@ -326,7 +326,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "8L"
+                  "Value": "14L"
                 }
               }
             }
@@ -362,7 +362,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#08203F'"
+                      "Value": "'#000000'"
                     }
                   }
                 }
@@ -371,21 +371,21 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "94L"
+                  "Value": "80L"
                 }
               }
             },
             "shadowBlur": {
               "expr": {
                 "Literal": {
-                  "Value": "10L"
+                  "Value": "16L"
                 }
               }
             },
             "shadowDistance": {
               "expr": {
                 "Literal": {
-                  "Value": "2L"
+                  "Value": "3L"
                 }
               }
             },

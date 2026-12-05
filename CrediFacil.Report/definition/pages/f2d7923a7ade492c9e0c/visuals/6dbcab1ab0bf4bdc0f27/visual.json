@@ -2,9 +2,9 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "6dbcab1ab0bf4bdc0f27",
   "position": {
-    "x": 860,
+    "x": 932,
     "y": 0,
-    "z": 42,
+    "z": 52,
     "width": 556,
     "height": 86,
     "tabOrder": 102
@@ -23,7 +23,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI Semibold', sans-serif",
                       "fontSize": "8pt",
-                      "color": "#E4ECF7"
+                      "color": "#E8C98A"
                     }
                   }
                 ],
@@ -36,7 +36,7 @@
                     "textStyle": {
                       "fontFamily": "'Segoe UI', sans-serif",
                       "fontSize": "7.5pt",
-                      "color": "#B9CBE3"
+                      "color": "#B9A98C"
                     }
                   }
                 ],
@@ -63,7 +63,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#1B1E23'"
                     }
                   }
                 }
@@ -94,7 +94,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#DDE7F5'"
+                      "Value": "'#2B3037'"
                     }
                   }
                 }
@@ -103,7 +103,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "8L"
+                  "Value": "14L"
                 }
               }
             }

@@ -2,9 +2,9 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f047c95d7ae9450b9bd8",
   "position": {
-    "x": 640,
+    "x": 712,
     "y": 548,
-    "z": 7,
+    "z": 17,
     "width": 776,
     "height": 226,
     "tabOrder": 7
@@ -92,7 +92,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0B1F3A'"
+                      "Value": "'#F2EEE6'"
                     }
                   }
                 }
@@ -137,7 +137,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#1B1E23'"
                     }
                   }
                 }
@@ -168,7 +168,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#DDE7F5'"
+                      "Value": "'#2B3037'"
                     }
                   }
                 }
@@ -177,7 +177,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "8L"
+                  "Value": "14L"
                 }
               }
             }
@@ -213,7 +213,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#08203F'"
+                      "Value": "'#000000'"
                     }
                   }
                 }
@@ -222,21 +222,21 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "94L"
+                  "Value": "80L"
                 }
               }
             },
             "shadowBlur": {
               "expr": {
                 "Literal": {
-                  "Value": "10L"
+                  "Value": "16L"
                 }
               }
             },
             "shadowDistance": {
               "expr": {
                 "Literal": {
-                  "Value": "2L"
+                  "Value": "3L"
                 }
               }
             },
@@ -307,7 +307,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#C9A86A'"
                     }
                   }
                 }
@@ -318,7 +318,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#08203F'"
+                      "Value": "'#14171B'"
                     }
                   }
                 }
@@ -335,7 +335,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#3B4A5F'"
+                      "Value": "'#C9C2B5'"
                     }
                   }
                 }
@@ -346,7 +346,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#14171B'"
                     }
                   }
                 }
@@ -363,7 +363,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F7FAFE'"
+                      "Value": "'#171A1F'"
                     }
                   }
                 }
@@ -387,7 +387,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EDF3FA'"
+                      "Value": "'#2A2F36'"
                     }
                   }
                 }
@@ -411,7 +411,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFF8E1'"
+                      "Value": "'#2A241B'"
                     }
                   }
                 }
@@ -422,7 +422,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#08203F'"
+                      "Value": "'#C9A86A'"
                     }
                   }
                 }

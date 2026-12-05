@@ -52,8 +52,63 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "credifacil-logo-dark.svg",
-          "path": "credifacil-logo-dark.svg",
+          "name": "credifacil-logo-onyx.svg",
+          "path": "credifacil-logo-onyx.svg",
+          "type": "Image"
+        },
+        {
+          "name": "credifacil-mark-onyx.svg",
+          "path": "credifacil-mark-onyx.svg",
+          "type": "Image"
+        },
+        {
+          "name": "dashboard-bg.png",
+          "path": "dashboard-bg.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-home.svg",
+          "path": "icon-nav-home.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-home-active.svg",
+          "path": "icon-nav-home-active.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-chart.svg",
+          "path": "icon-nav-chart.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-chart-active.svg",
+          "path": "icon-nav-chart-active.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-shield.svg",
+          "path": "icon-nav-shield.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-shield-active.svg",
+          "path": "icon-nav-shield-active.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-users.svg",
+          "path": "icon-nav-users.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-users-active.svg",
+          "path": "icon-nav-users-active.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icon-nav-sparkle.svg",
+          "path": "icon-nav-sparkle.svg",
           "type": "Image"
         },
         {
