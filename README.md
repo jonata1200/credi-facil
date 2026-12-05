@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="brand/credifacil-banner-onyx.png" alt="CrediFácil" width="520">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/credifacil-logo-dark.png">
+    <img src="brand/credifacil-logo-light.png" alt="CrediFácil" width="360">
+  </picture>
 </p>
 
 <h1 align="center">CrediFácil — Painel de Crédito</h1>
