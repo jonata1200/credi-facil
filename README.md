@@ -233,7 +233,15 @@ credi-facil/
 ├── CrediFacil.Report/          relatório PBIR (4 páginas, tema onyx, rail)
 ├── Data/                       CSVs sintéticos
 ├── brand/                      logo, banner, ícones e fundo
-├── docs/                       prints das quatro páginas
+├── docs/
+│   ├── modelo-semantico.md     tabelas, relações, Power Query e decisões
+│   ├── dicionario-dados.md     colunas, grãos, regras e qualidade
+│   ├── medidas-dax.md          catálogo completo das 20 medidas
+│   ├── design-system.md        paleta, grid, componentes e acessibilidade
+│   ├── 01-visao-executiva.png
+│   ├── 02-carteira-performance.png
+│   ├── 03-risco-inadimplencia.png
+│   └── 04-base-clientes.png
 ├── AGENTS.md                   regras de trabalho
 └── README.md
 ```
@@ -259,10 +267,19 @@ credi-facil/
 
 ## Documentação e validação
 
+**Documentação técnica:**
+
+- [Modelo semântico](docs/modelo-semantico.md) — tabelas, relacionamentos, Power Query, medidas e decisões de modelagem.
+- [Dicionário de dados](docs/dicionario-dados.md) — colunas, grãos, regras de negócio, qualidade e totais da base.
+- [Medidas DAX](docs/medidas-dax.md) — catálogo completo das 20 medidas, fórmulas, formatos e finalidade.
+- [Design system](docs/design-system.md) — paleta, tipografia, grid, componentes, acessibilidade e manutenção do tema.
+
+**Outros recursos:**
+
 - [AGENTS.md](AGENTS.md) — regras de trabalho e padrão do projeto.
-- `CrediFacil.SemanticModel/definition` — tabelas, relacionamentos, medidas e parâmetro de dados.
-- `CrediFacil.Report/definition` — páginas, visuais e tema do relatório.
-- `docs/` — prints das quatro páginas do painel.
+- `CrediFacil.SemanticModel/definition` — definição TMDL do modelo.
+- `CrediFacil.Report/definition` — definição PBIR do relatório.
+- `docs/` — documentação técnica e prints das quatro páginas.
 
 Validação do relatório:
 
