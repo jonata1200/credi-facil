@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/credifacil-logo-dark.png">
-    <img src="brand/credifacil-logo-light.png" alt="CrediFácil" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="brand/credifacil-logo-panel-dark.png">
+    <img src="brand/credifacil-logo-panel-light.png" alt="CrediFácil" width="360">
   </picture>
 </p>
 
