@@ -60,25 +60,25 @@ O painel funciona como a camada de leitura executiva da carteira, com navegaçã
 
 ### Visão Executiva
 
-![Visão Executiva](docs/01-visao-executiva.png)
+![Visão Executiva](docs/screenshots/01-visao-executiva.png)
 
 *4 KPIs, evolução da carteira, composição por status, inadimplência por segmento, carteira por canal e leitura do período.*
 
 ### Carteira & Performance
 
-![Carteira & Performance](docs/02-carteira-performance.png)
+![Carteira & Performance](docs/screenshots/02-carteira-performance.png)
 
 *Carteira e valor pago por mês, mix por canal e produto, matriz produto × status e filtros de ano, segmento e canal.*
 
 ### Risco & Inadimplência
 
-![Risco & Inadimplência](docs/03-risco-inadimplencia.png)
+![Risco & Inadimplência](docs/screenshots/03-risco-inadimplencia.png)
 
 *Inadimplência por produto, UF e faixa de score; valor em risco, contratos inadimplentes e desempenho por produto.*
 
 ### Base de Clientes
 
-![Base de Clientes](docs/04-base-clientes.png)
+![Base de Clientes](docs/screenshots/04-base-clientes.png)
 
 *Perfil da base, renda e score; distribuição por UF, segmento, faixa de renda e faixa de score, com carteira por cliente.*
 
@@ -238,10 +238,11 @@ credi-facil/
 │   ├── dicionario-dados.md     colunas, grãos, regras e qualidade
 │   ├── medidas-dax.md          catálogo completo das 20 medidas
 │   ├── design-system.md        paleta, grid, componentes e acessibilidade
-│   ├── 01-visao-executiva.png
-│   ├── 02-carteira-performance.png
-│   ├── 03-risco-inadimplencia.png
-│   └── 04-base-clientes.png
+│   └── screenshots/
+│       ├── 01-visao-executiva.png
+│       ├── 02-carteira-performance.png
+│       ├── 03-risco-inadimplencia.png
+│       └── 04-base-clientes.png
 ├── AGENTS.md                   regras de trabalho
 └── README.md
 ```
